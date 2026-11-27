@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methods &amp; limitations · Real Windy City Research</title>
+<meta name="description" content="Cheyenne transcript research archive — automatic captions are unverified; research only.">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<div class="banner"><strong>Research archive — not publication-ready.</strong> Automatic captions (ASR) are unverified: quotes, figures, dates and speaker labels must be checked against the recordings and official records. Allegations are recorded as allegations, not findings.</div>
+<header class="site">
+  <button class="hamburger" id="hamburger" aria-label="Toggle navigation">☰ Menu</button>
+  <a class="brand" href="index.html"><span class="mark">◉</span><span>REAL WINDY CITY<small>Research archive</small></span></a>
+  <div class="header-meta">
+    <span class="hide-sm">Cheyenne, Wyoming · ASR unverified</span>
+    <a href="methods.html">Methods</a>
+    <a href="https://github.com/therealwindycity/real-windy-city-research" target="_blank" rel="noopener">Source repo ↗</a>
+  </div>
+</header>
+<div class="shell">
+<nav class="side" id="sidenav">
+<div class="group"><div class="glabel">Start here</div><a href="index.html">Home<span class="sub">Overview &amp; map of the archive</span></a><a href="start.html">How the desk is organized<span class="sub">Catalog, tracks, limits</span></a><a href="methods.html" class="active">Methods &amp; limitations<span class="sub">What signals mean / what they don&#x27;t</span></a></div><div class="group"><div class="glabel">Detail series — every candidate minute examined</div><a href="detail-early.html">Early meetings<span class="sub">5 meetings · 16 interventions</span></a><a href="detail-apr-may.html">April–May<span class="sub">5 meetings · 34 events</span></a><a href="detail-jun.html">June<span class="sub">4 meetings · 42 events</span></a><a href="detail-jul.html">July<span class="sub">4 meetings · 35 events</span></a><a href="detail-aug.html">August<span class="sub">7 entries · 16 events · 3 exclusions</span></a><a href="detail-sep.html">September<span class="sub">2 meetings · 28 events</span></a><a href="detail-oct.html">October<span class="sub">7 meetings · 74 candidates · 34 speeches</span></a></div><div class="group"><div class="glabel">Reference</div><a href="worksheets.html">Detail worksheets<span class="sub">Pending meeting cluster sheets</span></a><a href="batches-index.html">All Miller batches<span class="sub">Index of the six archive batches</span></a><a href="batch-jan-mar.html">Batch · Jan–Mar<span class="sub">Raw candidates + context</span></a><a href="batch-apr-may.html">Batch · Apr–May<span class="sub">Raw candidates + context</span></a><a href="batch-jun-jul.html">Batch · Jun–Jul<span class="sub">Raw candidates + context</span></a><a href="batch-aug-sep.html">Batch · Aug–Sep<span class="sub">Raw candidates + context</span></a><a href="batch-oct.html">Batch · October<span class="sub">Raw candidates + context</span></a><a href="batch-nov.html">Batch · November<span class="sub">Raw candidates + context</span></a></div><div class="group"><div class="glabel">Evidence &amp; analysis</div><a href="evidence.html">Issue–evidence matrix<span class="sub">Claims vs support vs counters</span></a><a href="months.html">All-months analysis<span class="sub">Cross-month patterns</span></a><a href="meeting-analysis.html">Meeting notes<span class="sub">Interpretive reading notes</span></a><a href="zoom.html">Nov. 23 Zoom — labeled turns<span class="sub">262 segments, 14 clusters</span></a><a href="nov23-clusters.html">Nov. 23 cluster analysis<span class="sub">Threaded topics</span></a></div><div class="group"><div class="glabel">Data</div><a href="inventory.html">Complete name-hit inventory<span class="sub">614 candidate item-minutes</span></a></div><div class="group"><div class="glabel">Stories &amp; media</div><a href="stories.html">Developed stories<span class="sub">7 record-based drafts</span></a><a href="media.html">Media &amp; backups<span class="sub">Montages, cards, GitHub release</span></a></div><div class="group toc" id="toc" hidden><div class="glabel">On this page</div></div>
+</nav>
+<main class="">
+<article class="prose">
+<h1>Methods &amp; limitations</h1>
+<p><strong>What this archive is.</strong> A local research application and static web archive built over the City of Cheyenne's
+public meeting recordings and their published captions, organized to answer one question systematically:
+<em>what did Charles Miller actually say, in context, across the months — and what does the record show around it?</em></p>
+<h2>What was indexed</h2>
+<ul>
+<li><strong>804 catalog items</strong> (650 with recognized captions, 154 without).</li>
+<li><strong>1,840 caption tracks</strong> (English and Spanish, VTT and SRT variants) parsed into <strong>105,342</strong> approximate one-minute searchable blocks from 5,062,202 raw cue blocks.</li>
+<li>Track and language duplicates are <strong>not</strong> independent recordings or events. Some meetings were uploaded twice (e.g., PSC Oct 19 = items 789 and 796) and are covered once.</li>
+</ul>
+<h2>How the detail series works</h2>
+<ol>
+<li><strong>Candidate scan</strong> — exact-token &quot;Charles&quot;/&quot;Miller&quot; proximity across every indexed track produces <em>candidate item-minutes</em> (614 total for 2026 work). A candidate is a <strong>name match, not a speech</strong>.</li>
+<li><strong>Windows</strong> — each candidate is pulled with context (≈60 s before, ≈120 s after, merged across short gaps) into per-meeting window files.</li>
+<li><strong>Window-boundary audit</strong> — every window is diffed against the track's minute blocks; speech cut by a window boundary is re-pulled directly from the database until the classification runs to a natural end or an explicit time-expiry.</li>
+<li><strong>Official minutes</strong> — the city's published minutes are read for every in-scope meeting so official speaker credits, votes, and points of order sit next to the recording.</li>
+<li><strong>Classification</strong> — each candidate is labeled: speech / partial / missed-or-declined / staff–other-Charles / duplicate-upload / exclusion, with a short headline and cross-links.</li>
+<li><strong>Exclusions</strong> — meetings where the hits are a different person (e.g., planning director Charles Bloom, the <em>Miller School</em>, &quot;Deming&quot;) are documented as exclusions, not silently dropped.</li>
+</ol>
+<h2>What the signals mean — and what they do not</h2>
+<ul>
+<li><strong>ASR captions are unverified.</strong> Names, numbers, dates, and quotations are commonly wrong. Listen before quoting.</li>
+<li><strong>Archive date ≠ event date.</strong> Several items were archived days or months after the meeting (documented per batch).</li>
+<li><strong>Proximity search misses unlabeled speech</strong> (captionless remarks, dropped speaker tags) <strong>and catches other people</strong> mentioning the names.</li>
+<li><strong>A candidate minute is not a speaker attribution.</strong> Speaker labels on this site are transcriptions of what the caption says, not verified identifications.</li>
+<li><strong>Zero pattern matches ≠ legality.</strong> Absence of a phrase is not evidence of anything.</li>
+<li><strong>Allegations are allegations.</strong> Claims of illegality, bias, or misconduct in the source material (and in the analysis) are recorded as claims with their responses — never as findings. No claim of lying, coercion, unlawful conduct, complete coverage, or publication-readiness is made anywhere in this archive.</li>
+</ul>
+<h2>Coverage status</h2>
+<ul>
+<li><strong>Detailed (27+ meetings):</strong> early batch, Apr–May, June, July, August, September, October — see the detail series.</li>
+<li><strong>Pending:</strong> the November meetings plus three January/February stragglers — tracked in the <a href="worksheets.html">detail worksheets</a>.</li>
+<li><strong>Known open records:</strong> minutes not yet posted (Planning Commission Oct 19), unlocated pages (HPB), and items flagged <code>[verify]</code> throughout.</li>
+</ul>
+<h2>Before using anything here</h2>
+<ol>
+<li><strong>Listen</strong> to the cited recording segment.</li>
+<li><strong>Read the official minutes</strong> for the vote/speaker credits.</li>
+<li><strong>Check the primary documents</strong> referenced (contracts, ordinances, staff reports).</li>
+<li><strong>Seek response</strong> from every person characterized.</li>
+<li><strong>Rights &amp; legal review</strong> before any publication or broadcast use.</li>
+</ol>
+<p><em>Captions and machine flags can be wrong, incomplete, or sensitive. They do not establish quotations, decisions, speakers, assignments, or wrongdoing.</em></p>
+
+</article>
+</main>
+</div>
+<footer class="site">
+Real Windy City research workspace · Built from the Cheyenne Transcript Desk ·
+<a href="https://github.com/therealwindycity/real-windy-city-site" target="_blank" rel="noopener">This site's source</a> ·
+<a href="https://github.com/therealwindycity/real-windy-city-research" target="_blank" rel="noopener">Full research repo</a><br>
+Automatic transcription and machine signals can be wrong or incomplete. Verify audio, context, and primary records before relying on anything here.
+</footer>
+<script>
+document.getElementById('hamburger').addEventListener('click',function(){document.body.classList.toggle('nav-open');});
+// auto table of contents from h2/h3
+(function(){
+  var art=document.querySelector('article.prose'); if(!art) return;
+  var heads=art.querySelectorAll('h2,h3'); if(heads.length<4) return;
+  var toc=document.getElementById('toc'); toc.hidden=false;
+  heads.forEach(function(h,i){
+    if(!h.id) h.id='sec-'+i;
+    var a=document.createElement('a');
+    a.href='#'+h.id; a.textContent=h.textContent;
+    a.className='toc-link'+(h.tagName==='H3'?' toc-h3':'');
+    toc.appendChild(a);
+  });
+  var links=toc.querySelectorAll('a');
+  var obs=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(l){l.classList.remove('active');});
+        var m=toc.querySelector('a[href="#'+e.target.id+'"]'); if(m) m.classList.add('active');
+      }
+    });
+  },{rootMargin:'-20% 0px -70% 0px'});
+  heads.forEach(function(h){obs.observe(h);});
+})();
+</script>
+</body>
+</html>
